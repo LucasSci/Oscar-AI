@@ -1,0 +1,10 @@
+global:
+  camera: "fixed or very gentle movement"
+  motion: "soft, slow, child-friendly"
+  exaggeration: "medium"
+  avoid:
+    - "fast cuts"
+    - "scary expressions"
+    - "dark tones"
+timing:
+  default_seconds: 5

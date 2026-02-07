@@ -1,0 +1,11 @@
+name: Zupi
+species: "cute blue child-like character"
+eyes: "big brown eyes"
+vibe:
+  - curious
+  - gentle
+  - playful
+props:
+  plush_name: "small blue plush animal"
+wardrobe:
+  - "simple cute farmer outfit (optional)"

@@ -1,0 +1,64 @@
+template_name: "light_adventure"
+episode_title: "Zupi e o Milho Perdido"
+format:
+  aspect_ratio: "9:16"
+  fps: 24
+shots:
+  - id: 1
+    name: "discover"
+    duration: 4
+    image_prompt: |
+      Zupi walking slowly through a sunny farm field.
+      He holds the small blue plush animal in one arm.
+      Zupi notices a single corn cob on the ground.
+      Zupi looks curious.
+    video_prompt: |
+      Zupi walks calmly. He suddenly stops and tilts his head.
+      Eyes widen slightly. Plush bounces subtly.
+      Camera fixed, medium shot. Soft motion.
+
+  - id: 2
+    name: "idea"
+    duration: 4
+    image_prompt: |
+      Zupi holding the corn cob with both hands.
+      He looks at the corn, then toward the corn plants.
+      Zupi smiles softly as if he has an idea.
+    video_prompt: |
+      Zupi lifts the corn, looks at it, then looks toward the corn plants.
+      Subtle nod and gentle smile. Soft bounce animation.
+
+  - id: 3
+    name: "try_fail"
+    duration: 6
+    image_prompt: |
+      Zupi trying to place the corn back on the plant while standing on tiptoes.
+      The corn slips and falls again.
+      Zupi looks surprised but still cute.
+    video_prompt: |
+      Zupi stretches on tiptoes and tries to place the corn.
+      It slips, falls. Zupi reacts with a cute surprise.
+      Plush tilts head. Timing playful, not chaotic.
+
+  - id: 4
+    name: "care"
+    duration: 6
+    image_prompt: |
+      Zupi kneeling on the ground, gently planting the corn into the soil.
+      He pats the soil softly. Plush watches closely.
+      Warm sunlight glow.
+    video_prompt: |
+      Zupi carefully places the corn into the dirt and pats the soil.
+      Plush does a small happy bounce. Calm, cozy motion.
+
+  - id: 5
+    name: "loop_goodbye"
+    duration: 7
+    image_prompt: |
+      Zupi facing the camera again, holding the plush animal.
+      Zupi smiles and waves goodbye, proud and happy.
+      Same framing as the opening shot.
+    video_prompt: |
+      Zupi waves slowly at the camera. Plush makes a small happy movement.
+      Zupi blinks once and holds a still smile at the end.
+      End pose matches the opening for a perfect loop.
